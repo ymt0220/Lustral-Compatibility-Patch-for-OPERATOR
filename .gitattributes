@@ -1,0 +1,4 @@
+*.patch -text
+*.ps1 text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf

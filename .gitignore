@@ -1,0 +1,5 @@
+/artifacts/
+*.dll
+*.pdb
+*.zip
+*.log
